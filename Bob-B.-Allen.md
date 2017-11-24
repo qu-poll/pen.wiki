@@ -1,4 +1,4 @@
-- via: arx⠶[Robert B. Allen](https://arxiv.org/find/cs/1/au:+Allen_R/0/1/0/all/0/1)
+- via: arX⠶[Robert B. Allen](https://arxiv.org/find/cs/1/au:+Allen_R/0/1/0/all/0/1)
 
 paper|URL
 ---|---
