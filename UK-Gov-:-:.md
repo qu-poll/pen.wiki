@@ -1,0 +1,2 @@
+- https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/662508/industrial-strategy-white-paper.pdf
+  - accompanied by: https://www.thetimes.co.uk/edition/news/artificial-intelligence-is-bringing-changes-which-we-must-harness-for-the-good-xsg0q5sf7 (Matt Hancock MP in the Times)
