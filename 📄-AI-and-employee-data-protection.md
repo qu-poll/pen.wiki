@@ -1,0 +1,2 @@
+- http://uniglobalunion.org/news/global-union-sets-new-rules-next-frontier-work-ethical-ai-and-employee-data-protection
+  - via https://twitter.com/mtrc/status/940551298600132609
