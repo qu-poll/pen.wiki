@@ -1,0 +1,2 @@
+- could be an interesting exercise to try and reproduce this from given sources:
+  - https://www.oxfordinsights.com/government-ai-readiness-index
