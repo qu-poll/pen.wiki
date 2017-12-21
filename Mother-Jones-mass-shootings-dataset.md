@@ -1,0 +1,4 @@
+- https://github.com/fatchat/mother-jones-mass-shootings
+- https://github.com/mksamelson/MassShootings
+- http://www.motherjones.com/politics/2012/12/mass-shootings-mother-jones-full-data/
+- http://www.motherjones.com/politics/2012/07/mass-shootings-map
