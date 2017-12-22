@@ -1,0 +1,2 @@
+- https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/
+  - via: https://mobile.twitter.com/conradhackett/status/944047673572720640
