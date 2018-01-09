@@ -5,4 +5,4 @@
 
 - - -
 
-- sew note on OECD: https://theguardian.com/public-leaders-network/2018/jan/08/switch-brexit-billions-ai-transform-uk-health-and-social-care
+- see note on OECD: https://theguardian.com/public-leaders-network/2018/jan/08/switch-brexit-billions-ai-transform-uk-health-and-social-care
