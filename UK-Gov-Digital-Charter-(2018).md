@@ -20,3 +20,17 @@ The Charter brings together a broad, ongoing programme, which will evolve as tec
 - **Digital markets** – ensuring digital markets are working well, including through supporting data portability and the better use, control and sharing of data.
 - **Disinformation** – limiting the spread and impact of disinformation intended to mislead for political, personal and/or financial gain.
 - **Cyber security** – supporting businesses and other organisations to take the steps necessary to keep themselves and individuals safe from malicious cyber activity, including by reducing the burden of responsibility on end-users.
+
+## Approach
+
+The Charter will not be developed by government alone. We will look to the tech sector, businesses and civil society to own these challenges with us, using our convening power to bring them together with other interested parties to find solutions.
+
+As we work on the Charter, we are committing to:
+
+- make it as easy as possible for citizens and others to give us their views
+- harness the ingenuity of the tech sector, looking to them for answers to specific technological challenges, rather than government dictating precise solutions
+- consider the full range of possible solutions, including legal changes where necessary, to establish standards and norms online
+- lead by example, including through our procurement policy and the unique data we hold
+- build an international coalition of like-minded countries to develop a joint approach
+
+Technology is always evolving and so will the Charter, adapting to respond to new challenges and opportunities. This is a living document, which we will update as we make progress on our work programme.
